@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/estilos.css" />
+  <title>Pelix - Perfil</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="Home">
+  <header>
+    <div class="logo-nav-container">
+      <a href="vista_principal.html">
+        <img src="assets/logo.png" alt="Logo" class="logo" />
+      </a>
+      <nav class="menu">
+        <ul>
+          <li><a href="vistas_favoritos.html">💕</a></li>
+          <li><a href="vista_principal.html">Home</a></li>
+          <li><a href="vista_series.html">Series</a></li>
+          <li><a href="vista_peliculas.html">Películas</a></li>
+          <li><a href="vista_perfil.html">Perfil</a></li>
+          <li><a href="index.html">Salir</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <form id="perfil-form" class="perfil-container">
+  <div class="perfil-usuario">
+    <img id="avatar-img"
+      src="assets/icono-perfil-usuario-estilo-plano-ilustracion-vector-avatar-miembro-sobre-fondo-aislado-concepto-negocio-signo-permiso-humano_157943-15752.avif"
+      alt="Avatar de usuario">
+  </div>
+    <div id="info-usuario" style="text-align:center; margin-bottom: 20px;">
+</div>
+
+
+  <div class="perfil-formulario">
+    <div class="formulario-izq">
+      <label for="pass-nueva">Nueva contraseña:</label>
+      <input type="password" id="pass-nueva" class="input-movil" placeholder="Ingrese nueva contraseña" required>
+
+      <label for="pass-repetir">Repetir contraseña:</label>
+      <input type="password" id="pass-repetir" class="input-movil" placeholder="Ingrese nueva contraseña" required>
+    </div>
+
+    <div class="formulario-der">
+      <p><strong>Método de pago</strong></p>
+      <label><input type="radio" name="metodo" value="tarjeta" id="radio-tarjeta" checked> Tarjeta de débito</label>
+      <div class="grupo-tarjeta" id="grupo-tarjeta" style="display:none;">
+        <input type="number" id="numero-tarjeta" placeholder="Número de tarjeta" class="input-peq input-movil" required>
+        <input type="number" id="clave-tarjeta" placeholder="XXX" class="input-code input-movil" required>
+      </div>
+      <label><input type="radio" name="metodo" value="cupon" id="radio-cupon" required> Cupón de pago</label>
+      <div class="grupo-cupon" id="grupo-cupon" style="display:none;">
+        <input type="text" id="codigo-cupon" placeholder="Código de cupón" class="input-movil">
+      </div>
+      <label><input type="checkbox" id="pago-facil"> Pago fácil</label>
+      <label><input type="checkbox" id="rapipago"> RapiPago</label>
+      <label><input type="radio" name="metodo" value="transferencia" id="radio-transferencia"> Transferencia bancaria</label>
+      <p id="cbu">CBU: 2183909411100018971375</p>
+    </div>
+  </div>
+<div id="mensaje-error" style="color: #ff4444; margin-bottom: 10px;"></div>
+  <div class="perfil-botones">
+    <button type="submit" id="btn-guardar" class="btn btn-verde" >Guardar cambios</button>
+    <button type="button" id="btn-cancelar" class="btn btn-rojo">Cancelar subscripción</button>
+  </div>
+</form>
+  <hr>
+
+    <footer>
+        <div class="footer-container">
+
+            <section class="Menu">
+                <h5>MENÚ</h3>
+                    <ul class="menu-list">
+                        <li><a href="vista_principal.html">Home</a></li>
+                        <li><a href="vista_series.html">Series</a></li>
+                        <li><a href="vista_peliculas.html">Películas</a></li>
+                        <li><a href="vista_perfil.html">Perfil</a></li>
+                    </ul>
+            </section>
+
+            <section class="Redes-sociales">
+                <div class="icons">
+                    <h5>¡SÍGUENOS!</h3>
+                        <a href="#"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok fa-lg"></i></a>
+                </div>
+            </section>
+
+            <section class="Legal">
+                <h5>LEGAL</h3>
+                    <ul class="legal-list">
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Legal</a></li>
+                    </ul>
+            </section>
+
+        </div>
+    </footer>
+<div id="modal-confirmacion">
+  <div class="modal-contenido">
+    <h3 style="margin-bottom:15px;">Confirma tu contraseña</h3>
+    <input type="password" id="input-pass-confirm" placeholder="Contraseña actual">
+    <div style="margin-top:10px;">
+      <button id="btn-modal-confirmar">Confirmar</button>
+      <button id="btn-modal-cancelar">Cancelar</button>
+    </div>
+    <div id="modal-error"></div>
+  </div>
+</div>
+<script src="JS/perfil.js"></script>
+</body>
+
+</html>
